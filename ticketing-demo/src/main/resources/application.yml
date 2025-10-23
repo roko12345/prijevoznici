@@ -10,7 +10,8 @@ spring:
       group-id: ticketing-demo-group
       auto-offset-reset: earliest
     producer:
-      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
     properties:
       spring:
         json:
